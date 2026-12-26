@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Infinicraft</title><link rel="stylesheet" href="style.css"></head><body>
+<main id="board" aria-label="Workbench"><h1>Infinicraft</h1><p id="msg" role="status">Drag elements here and drop one on another.</p></main>
+<aside>
+<p id="count"></p><input id="search" type="search" placeholder="Search elements" aria-label="Search elements">
+<div id="list"></div>
+<details><summary>AI mode (endless)</summary>
+<label><input id="ai" type="checkbox"> Invent missing recipes</label>
+<label>Gemini API key <input id="apikey" type="password" autocomplete="off"></label>
+<label>Model <input id="model" list="models" value="gemini-3.5-flash-lite"></label>
+<datalist id="models"><option value="gemini-3.5-flash-lite"><option value="gemini-3.8-flash"></datalist></details>
+<button id="clear">Clear workbench</button> <button id="reset">Reset progress</button>
+</aside>
+<script type="module" src="src/game.js"></script></body></html>
